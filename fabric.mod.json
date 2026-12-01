@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "expandablechests",
+  "version": "${version}",
+  "name": "Expandable Chests",
+  "description": "Chests that join into any shape; slots scale with size.",
+  "authors": [],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.expandablechests.ExpandableChestsMod"],
+    "client": ["com.expandablechests.ExpandableChestsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
